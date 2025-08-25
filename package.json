@@ -1,0 +1,39 @@
+{
+  "name": "theme",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "browser-sync": "^2.26.3",
+    "check": "^1.0.0",
+    "gulp-autoprefixer": "^6.0.0",
+    "gulp-imagemin": "^5.0.3",
+    "gulp-livereload": "^4.0.1",
+    "gulp-livereload-2": "^3.8.1",
+    "gulp-pug": "^4.0.1",
+    "gulp-w3c-html-validator": "^1.4.2",
+    "jade": "^1.11.0",
+    "livereload": "^0.7.0",
+    "npm": "^6.5.0"
+  },
+  "description": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nisanurcebecioglu/Gebze-Admin-Paneli-master.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Nisanurcebecioglu/Gebze-Admin-Paneli-master/issues"
+  },
+  "homepage": "https://github.com/Nisanurcebecioglu/Gebze-Admin-Paneli-master#readme",
+  "devDependencies": {
+    "@types/jquery": "^3.5.33",
+    "gulp": "^4.0.2",
+    "sass": "^1.90.0",
+    "typescript": "^5.9.2"
+  }
+}
